@@ -26,7 +26,8 @@ export type Costume = {
     | "wig"
     | "laurel"
     | "headscarf"
-    | "pith";
+    | "pith"
+    | "caping";
   hatColor?: string;
   plume?: string;
   hair?: "none" | "short" | "long" | "curly" | "bun" | "wig";

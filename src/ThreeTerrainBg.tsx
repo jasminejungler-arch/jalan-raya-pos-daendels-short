@@ -1666,17 +1666,17 @@ function getEngine(): Engine | null {
       stripe2.position.set(sx, 6.20, -11.72);
       panturaGroup.add(stripe2);
     }
-    // Dual-armed highway streetlamps down the median glowing warmly at dusk
-    for (let lz = -28; lz <= 12; lz += 8.0) {
-      const pole = new THREE.Mesh(new THREE.CylinderGeometry(0.10, 0.14, 5.2, 8), steelMat);
-      pole.position.set(0, 2.75, lz);
-      panturaGroup.add(pole);
-      const arm = new THREE.Mesh(new THREE.BoxGeometry(3.2, 0.12, 0.12), steelMat);
-      arm.position.set(0, 5.3, lz);
-      panturaGroup.add(arm);
-      for (const side of [-1.5, 1.5]) {
-        const bulb = new THREE.Mesh(new THREE.SphereGeometry(0.28, 10, 8), lampGlowMat);
-        bulb.position.set(side, 5.18, lz);
+    // Outer shoulder highway streetlamps curving inward (keeps central Pantura highway & gantry sign 100% unobstructed!)
+    for (let lz = -28; lz <= 8; lz += 9.0) {
+      for (const side of [-1, 1]) {
+        const pole = new THREE.Mesh(new THREE.CylinderGeometry(0.10, 0.13, 5.4, 8), steelMat);
+        pole.position.set(side * 6.45, 2.8, lz);
+        panturaGroup.add(pole);
+        const arm = new THREE.Mesh(new THREE.BoxGeometry(1.8, 0.12, 0.12), steelMat);
+        arm.position.set(side * 5.65, 5.45, lz);
+        panturaGroup.add(arm);
+        const bulb = new THREE.Mesh(new THREE.SphereGeometry(0.24, 10, 8), lampGlowMat);
+        bulb.position.set(side * 4.85, 5.32, lz);
         panturaGroup.add(bulb);
       }
     }
@@ -1738,21 +1738,25 @@ function getEngine(): Engine | null {
     const mudBase = new THREE.Mesh(new THREE.BoxGeometry(76, 4.0, 86), jungleFloorMat);
     mudBase.position.set(0, -2.0, -4);
     mudRoadGroup.add(mudBase);
-    // Winding muddy rutted cart track + raised mud embankments + puddles
-    for (let mz = -34; mz <= 22; mz += 2.6) {
-      const wobble = Math.sin(mz * 0.18) * 1.4;
-      const seg = new THREE.Mesh(new THREE.BoxGeometry(6.8, 0.22, 3.0), deepMudMat);
+    // Smoothly curved, overlapping muddy rutted cart track + organic mud ruts & puddles
+    for (let mz = -34; mz <= 22; mz += 2.0) {
+      const wobble = Math.sin(mz * 0.15) * 1.35;
+      const slope = Math.cos(mz * 0.15) * 1.35 * 0.15;
+      const yaw = Math.atan(slope);
+      const seg = new THREE.Mesh(new THREE.BoxGeometry(7.2, 0.22, 3.2), deepMudMat);
       seg.position.set(wobble, 0.05, mz);
+      seg.rotation.y = yaw;
       mudRoadGroup.add(seg);
       for (const rx of [-1.45, 1.45]) {
-        const rut = new THREE.Mesh(new THREE.BoxGeometry(0.65, 0.28, 2.8), rutMat);
+        const rut = new THREE.Mesh(new THREE.BoxGeometry(0.58, 0.27, 2.9), rutMat);
         rut.position.set(wobble + rx, 0.12, mz);
+        rut.rotation.y = yaw;
         mudRoadGroup.add(rut);
       }
-      if (Math.abs(mz) % 5 < 2.6) {
-        const pud = new THREE.Mesh(new THREE.CylinderGeometry(1.1, 1.1, 0.06, 12), puddleMat);
-        pud.scale.set(1.2, 1, 1.6);
-        pud.position.set(wobble + (mz % 2 === 0 ? -0.6 : 0.7), 0.18, mz);
+      if (Math.abs(mz) % 6 < 2.0) {
+        const pud = new THREE.Mesh(new THREE.CylinderGeometry(1.15, 1.15, 0.06, 14), puddleMat);
+        pud.scale.set(1.25, 1, 1.65);
+        pud.position.set(wobble + (mz % 4 === 0 ? -0.55 : 0.65), 0.18, mz);
         mudRoadGroup.add(pud);
       }
     }
@@ -1835,15 +1839,23 @@ function getEngine(): Engine | null {
     const parapetMat = new THREE.MeshToonMaterial({ color: "#6e6960", gradientMap: toonRamp });
 
     // Deep continuous Javanese ravine valley floor far below left side (ZERO sky gap!)
-    const ravineBase = new THREE.Mesh(new THREE.BoxGeometry(86, 4.0, 88), valleyFloorMat);
-    ravineBase.position.set(-10, -4.5, -6);
+    const ravineBase = new THREE.Mesh(new THREE.BoxGeometry(110, 4.0, 108), valleyFloorMat);
+    ravineBase.position.set(-14, -4.5, -10);
     cadasCliffGroup.add(ravineBase);
-    // Distant layered Sumedang misty valley hills on the far left (-12..-24)
-    for (let vz = -28; vz <= 6; vz += 7.0) {
-      const vHill = new THREE.Mesh(new THREE.ConeGeometry(6.5, 6.2 + (Math.abs(vz) % 3) * 1.4, 7), treeLeafA);
-      vHill.position.set(-16.5 - (Math.abs(vz) % 4), 0.2, vz);
+    // Layered distant Sumedang misty mountain ridges spanning the entire left horizon!
+    for (let vz = -38; vz <= 12; vz += 6.5) {
+      const vHill = new THREE.Mesh(new THREE.ConeGeometry(8.2, 7.6 + (Math.abs(vz) % 3) * 1.6, 8), treeLeafA);
+      vHill.position.set(-16.0 - (Math.abs(vz) % 5) * 1.1, 0.8, vz);
       cadasCliffGroup.add(vHill);
     }
+    // Distant bend cliff wall sealing the vanishing point so Cadas Pangeran curves around solid rock!
+    const farBendCliff = new THREE.Mesh(new THREE.BoxGeometry(14.0, 14.5, 8.0), cliffRockB);
+    farBendCliff.position.set(-1.2, 6.2, -31.0);
+    farBendCliff.rotation.y = 0.28;
+    cadasCliffGroup.add(farBendCliff);
+    const farBendCanopy = new THREE.Mesh(new THREE.SphereGeometry(5.8, 10, 8), treeLeafA);
+    farBendCanopy.position.set(-1.0, 13.8, -30.5);
+    cadasCliffGroup.add(farBendCanopy);
     // Narrow carved mountain ledge highway cut into the side of Cadas Pangeran (x=-3.8..+4.2)
     const ledgeRoad = new THREE.Mesh(new THREE.BoxGeometry(8.6, 5.0, 86), ledgeMat);
     ledgeRoad.position.set(0.4, -2.35, -4);

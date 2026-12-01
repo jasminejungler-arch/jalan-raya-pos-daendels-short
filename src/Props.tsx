@@ -537,14 +537,14 @@ export const Icon: React.FC<{ icon: PropIcon; frame: number }> = ({ icon, frame 
       // Iconic Dutch East Indies white stone PAAL / Postweg kilometer marker
       return (
         <g stroke={INK} strokeWidth={4} strokeLinejoin="round">
-          <ellipse cx={0} cy={6} rx={36} ry={10} fill="#000" opacity={0.22} stroke="none" />
-          <rect x={-32} y={-8} width={64} height={14} rx={4} fill="#7d7a72" />
-          <path d="M -24 -8 L -24 -88 Q 0 -108 24 -88 L 24 -8 Z" fill="#f4efe3" />
-          <path d="M -24 -88 Q 0 -108 24 -88 L 24 -70 L -24 -70 Z" fill="#1e2226" />
-          <text x={0} y={-44} textAnchor="middle" fontFamily={SERIF} fontWeight={900} fontSize={20} fill="#161616" stroke="none">
+          <ellipse cx={0} cy={6} rx={40} ry={10} fill="#000" opacity={0.22} stroke="none" />
+          <rect x={-36} y={-8} width={72} height={14} rx={4} fill="#7d7a72" />
+          <path d="M -29 -8 L -29 -88 Q 0 -108 29 -88 L 29 -8 Z" fill="#f4efe3" />
+          <path d="M -29 -88 Q 0 -108 29 -88 L 29 -70 L -29 -70 Z" fill="#1e2226" />
+          <text x={0} y={-44} textAnchor="middle" fontFamily={SERIF} fontWeight={900} fontSize={15} fill="#161616" stroke="none">
             PAAL
           </text>
-          <text x={0} y={-22} textAnchor="middle" fontFamily={SERIF} fontWeight={800} fontSize={18} fill="#b82929" stroke="none">
+          <text x={0} y={-22} textAnchor="middle" fontFamily={SERIF} fontWeight={800} fontSize={16} fill="#b82929" stroke="none">
             1000
           </text>
         </g>

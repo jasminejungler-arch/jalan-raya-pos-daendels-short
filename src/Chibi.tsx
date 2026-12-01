@@ -193,6 +193,17 @@ const Hat: React.FC<{ c: Costume }> = ({ c }) => {
           <path d="M 66 60 Q 66 8 120 6 Q 174 8 174 60 Z" fill="#e8dcb4" stroke={INK} strokeWidth={OUT} />
         </g>
       );
+    case "caping":
+      // Authentic Javanese woven bamboo conical worker's hat (Caping)
+      return (
+        <g>
+          <path d="M 32 66 Q 120 84 208 66 L 120 -6 Z" fill={col === "#1b1b1b" ? "#d6b16b" : col} stroke={INK} strokeWidth={OUT} strokeLinejoin="round" />
+          {/* Woven bamboo ribs & apex cap */}
+          <path d="M 68 68 L 120 -4 M 102 72 L 120 -4 M 138 72 L 120 -4 M 172 68 L 120 -4" fill="none" stroke="#8a6328" strokeOpacity={0.55} strokeWidth={3} />
+          <path d="M 54 50 Q 120 62 186 50" fill="none" stroke="#8a6328" strokeOpacity={0.55} strokeWidth={3} />
+          <circle cx={120} cy={-4} r={7} fill="#5e3e18" stroke={INK} strokeWidth={3} />
+        </g>
+      );
     default:
       return null;
   }

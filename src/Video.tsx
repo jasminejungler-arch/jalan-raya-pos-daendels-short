@@ -312,7 +312,7 @@ export const MapVideo: React.FC<{ story: Story }> = ({ story }) => {
           const dy = co.dy ?? -220;
           const by = Math.min(H * 0.68, Math.max(190, py + dy));
           const above = by < py;
-          const showPointer = Math.hypot(bx - px, by - py) > 35;
+          const showPointer = Boolean(co.at) && Math.hypot(bx - px, by - py) > 35;
           return (
             <g opacity={s}>
               {showPointer && (

@@ -12,13 +12,13 @@
       "name": "H.W. Daendels",
       "costume": {
         "skin": "#f5cfb4",
-        "coat": "#182848",
+        "coat": "#1a305c",
         "vest": "#f4efe0",
-        "sash": "#c92626",
+        "sash": "#e88b25",
         "belt": "#d4a017",
         "hat": "bicorne",
         "hatColor": "#161b24",
-        "plume": "#e8c448",
+        "plume": "#f5f0e0",
         "hair": "short",
         "hairColor": "#6e523c",
         "epaulets": true,
@@ -29,7 +29,7 @@
       "name": "Napoleon",
       "costume": {
         "skin": "#f4d0b8",
-        "coat": "#152b54",
+        "coat": "#143d2c",
         "vest": "#ffffff",
         "sash": "#d42c2c",
         "belt": "#e0b338",
@@ -64,8 +64,8 @@
         "coat": "#6b4d32",
         "vest": "#4a3320",
         "belt": "#362516",
-        "hat": "turban",
-        "hatColor": "#38291c",
+        "hat": "caping",
+        "hatColor": "#d6b16b",
         "hair": "short",
         "hairColor": "#1a1614"
       }
@@ -265,15 +265,15 @@
         { "match": ["Dutch East Indies"], "fill": "#d9a04e", "t": 0.2 }
       ],
       "routes": [
-        { "from": [105.88, -6.07], "to": [107.92, -6.85], "via": [106.85, -6.18], "kind": "march", "color": "#c92626", "t0": 0.4, "t1": 2.2 },
-        { "from": [107.92, -6.85], "to": [110.42, -6.97], "via": [109.15, -6.82], "kind": "march", "color": "#c92626", "t0": 2.0, "t1": 3.6 },
-        { "from": [110.42, -6.97], "to": [113.93, -7.70], "via": [112.60, -7.15], "kind": "march", "color": "#c92626", "t0": 3.4, "t1": 5.2 }
+        { "from": [105.88, -6.07], "to": [107.92, -6.85], "via": [106.85, -6.18], "kind": "march", "color": "#c92626", "t0": 0.25, "t1": 1.35 },
+        { "from": [107.92, -6.85], "to": [110.42, -6.97], "via": [109.15, -6.82], "kind": "march", "color": "#c92626", "t0": 1.25, "t1": 2.35 },
+        { "from": [110.42, -6.97], "to": [113.93, -7.70], "via": [112.60, -7.15], "kind": "march", "color": "#c92626", "t0": 2.25, "t1": 3.45 }
       ],
       "pins": [
-        { "at": [105.88, -6.07], "label": "ANYER", "icon": "milestone", "labelSide": "top", "size": 0.85, "t": 0.3 },
-        { "at": [107.92, -6.85], "label": "SUMEDANG", "icon": "mountain", "labelSide": "bottom", "size": 0.82, "t": 1.8 },
-        { "at": [110.42, -6.97], "label": "SEMARANG", "icon": "city", "labelSide": "top", "size": 0.82, "t": 3.1 },
-        { "at": [113.93, -7.70], "label": "PANARUKAN", "icon": "milestone", "labelSide": "bottom", "size": 0.85, "t": 4.4 }
+        { "at": [105.88, -6.07], "label": "ANYER", "icon": "milestone", "labelSide": "top", "size": 0.85, "t": 0.2 },
+        { "at": [107.92, -6.85], "label": "SUMEDANG", "icon": "mountain", "labelSide": "bottom", "size": 0.82, "t": 0.9 },
+        { "at": [110.42, -6.97], "label": "SEMARANG", "icon": "city", "labelSide": "top", "size": 0.82, "t": 1.6 },
+        { "at": [113.93, -7.70], "label": "PANARUKAN", "icon": "milestone", "labelSide": "bottom", "size": 0.85, "t": 2.4 }
       ],
       "callout": { "text": "~1.000 KM • ±1 TAHUN!", "x": 0.5, "y": 0.25, "t": 0.8 }
     },

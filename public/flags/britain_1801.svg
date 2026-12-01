@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 60">
+  <rect width="90" height="60" fill="#012169"/>
+  <!-- St. Andrew white saltire -->
+  <path d="M0 0 L90 60 M90 0 L0 60" stroke="#ffffff" stroke-width="12"/>
+  <!-- St. Patrick red saltire (1801+) -->
+  <path d="M0 0 L90 60 M90 0 L0 60" stroke="#c8102e" stroke-width="4.5"/>
+  <!-- St. George white fimbriation -->
+  <path d="M45 0 V60 M0 30 H90" stroke="#ffffff" stroke-width="18"/>
+  <!-- St. George crimson cross -->
+  <path d="M45 0 V60 M0 30 H90" stroke="#c8102e" stroke-width="10"/>
+  <rect width="90" height="60" fill="none" stroke="#161616" stroke-width="2.5"/>
+</svg>

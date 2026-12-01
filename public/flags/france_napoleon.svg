@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 60">
+  <rect width="30" height="60" fill="#002395"/>
+  <rect x="30" width="30" height="60" fill="#ffffff"/>
+  <rect x="60" width="30" height="60" fill="#ed2939"/>
+  <!-- Subtle golden Napoleonic imperial laurel & N emblem -->
+  <circle cx="45" cy="30" r="10" fill="none" stroke="#d4a017" stroke-width="2.2" stroke-dasharray="3 2"/>
+  <text x="45" y="34" text-anchor="middle" font-family="serif" font-weight="900" font-size="13" fill="#b8860b">N</text>
+  <rect width="90" height="60" fill="none" stroke="#161616" stroke-width="2.5"/>
+</svg>

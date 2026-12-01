@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 60">
+  <rect width="90" height="60" fill="#0f5c36"/>
+  <rect x="4" y="4" width="82" height="52" fill="none" stroke="#f0c040" stroke-width="2.5"/>
+  <!-- Royal Sumedang Larang golden crown & wavy keris motif -->
+  <path d="M30 22 L36 14 L45 20 L54 14 L60 22 Z" fill="#f0c040" stroke="#161616" stroke-width="1.5"/>
+  <path d="M45 25 Q49 30 43 35 Q49 40 45 47" fill="none" stroke="#f0c040" stroke-width="3.5" stroke-linecap="round"/>
+  <rect width="90" height="60" fill="none" stroke="#161616" stroke-width="2.5"/>
+</svg>

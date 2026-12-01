@@ -1,0 +1,663 @@
+{
+  "title": "Jalan Raya Pos Daendels – Hidden Truths",
+  "fps": 30,
+  "durationSec": 91.16,
+  "voice": "voice.mp3",
+  "masterAudio": "master_audio.wav",
+  "voiceGain": 1.0,
+  "basemap": "world_1800.geojson",
+  "showCaptions": true,
+  "cast": {
+    "daendels": {
+      "name": "H.W. Daendels",
+      "costume": {
+        "skin": "#f5cfb4",
+        "coat": "#182848",
+        "vest": "#f4efe0",
+        "sash": "#c92626",
+        "belt": "#d4a017",
+        "hat": "bicorne",
+        "hatColor": "#161b24",
+        "plume": "#e8c448",
+        "hair": "short",
+        "hairColor": "#6e523c",
+        "epaulets": true,
+        "collar": "cravat"
+      }
+    },
+    "napoleon": {
+      "name": "Napoleon",
+      "costume": {
+        "skin": "#f4d0b8",
+        "coat": "#152b54",
+        "vest": "#ffffff",
+        "sash": "#d42c2c",
+        "belt": "#e0b338",
+        "hat": "bicorne",
+        "hatColor": "#141820",
+        "hair": "short",
+        "hairColor": "#3a2b20",
+        "epaulets": true,
+        "collar": "cravat"
+      }
+    },
+    "pangeran_kornel": {
+      "name": "Pangeran Kornel",
+      "costume": {
+        "skin": "#c98f60",
+        "coat": "#105c38",
+        "vest": "#8c6122",
+        "sash": "#e8b838",
+        "belt": "#d4a017",
+        "hat": "turban",
+        "hatColor": "#4a2c18",
+        "plume": "#f0c040",
+        "beard": "moustache",
+        "beardColor": "#1f1814",
+        "collar": "kalung"
+      }
+    },
+    "pekerja_jawa": {
+      "name": "Pekerja Jawa",
+      "costume": {
+        "skin": "#bf8556",
+        "coat": "#6b4d32",
+        "vest": "#4a3320",
+        "belt": "#362516",
+        "hat": "turban",
+        "hatColor": "#38291c",
+        "hair": "short",
+        "hairColor": "#1a1614"
+      }
+    },
+    "british_gen": {
+      "name": "Jenderal Inggris",
+      "costume": {
+        "skin": "#f5ccb0",
+        "coat": "#b82222",
+        "vest": "#f5f0e2",
+        "sash": "#f5f0e2",
+        "belt": "#1e1e1e",
+        "hat": "shako",
+        "hatColor": "#1b1d22",
+        "plume": "#ffffff",
+        "epaulets": true,
+        "collar": "cravat"
+      }
+    },
+    "pemudik": {
+      "name": "Pemudik Modern",
+      "costume": {
+        "skin": "#c99062",
+        "coat": "#24667d",
+        "vest": "#e8eff2",
+        "belt": "#2b2e33",
+        "hat": "none",
+        "hair": "short",
+        "hairColor": "#1a1a1c",
+        "collar": "none"
+      }
+    }
+  },
+  "beats": [
+    {
+      "start": 0.0,
+      "end": 5.6,
+      "mode": "scene",
+      "env": "pantura_mudik",
+      "ambience": "city",
+      "dateBadge": "JALUR PANTURA • MASA KINI",
+      "note": "Hook: Pantura Lebaran mudik highway, tapi bukan untuk mudik",
+      "characters": [
+        {
+          "id": "pemudik",
+          "x": 0.28,
+          "y": 0.78,
+          "face": "right",
+          "pose": "wave",
+          "expr": "smile",
+          "size": 1.04,
+          "poseAt": [
+            { "t": 3.0, "pose": "think", "expr": "worried" }
+          ],
+          "bubble": { "text": "MUDIK LEBARAN!", "t": 0.4, "style": "speech", "dur": 2.4 }
+        }
+      ],
+      "props": [
+        { "icon": "mudik_car", "x": 0.72, "y": 0.78, "size": 1.42, "t": 0.2 }
+      ],
+      "callout": { "text": "BUKAN UNTUK MUDIK!", "x": 0.5, "y": 0.36, "t": 3.2 }
+    },
+    {
+      "start": 5.6,
+      "end": 9.8,
+      "mode": "scene",
+      "env": "postweg_build",
+      "ambience": "jungle",
+      "dateBadge": "JAWA • 1808",
+      "note": "Dibangun untuk perang, harganya dibayar orang Jawa",
+      "characters": [
+        {
+          "id": "daendels",
+          "x": 0.25,
+          "y": 0.78,
+          "face": "right",
+          "pose": "point",
+          "expr": "angry",
+          "hold": "sword",
+          "size": 1.04,
+          "bubble": { "text": "JALAN PERANG!", "t": 0.35, "style": "badge", "dur": 2.6 }
+        },
+        {
+          "id": "pekerja_jawa",
+          "x": 0.76,
+          "y": 0.78,
+          "face": "left",
+          "pose": "sad",
+          "expr": "worried",
+          "hold": "pickaxe",
+          "size": 1.0
+        }
+      ],
+      "props": [
+        { "icon": "milestone", "x": 0.52, "y": 0.75, "size": 1.05, "t": 0.25 }
+      ]
+    },
+    {
+      "start": 9.8,
+      "end": 18.0,
+      "mode": "map",
+      "ambience": "battle",
+      "dateBadge": "EROPA • AWAL ABAD KE-19",
+      "note": "Masalah 1: Eropa terbakar, Napoleon kuasai Belanda, Inggris incar koloni",
+      "camera": { "center": [2.2, 49.6], "zoom": 11.8, "move": 1.0, "drift": 0.04 },
+      "highlights": [
+        { "match": ["France"], "fill": "#1d3880", "flag": "france_napoleon", "label": "PRANCIS", "labelAt": [1.8, 43.4], "t": 0.4 },
+        { "match": ["Batavian Republic"], "fill": "#d46a2c", "flag": "nl_batavia", "label": "BELANDA", "labelAt": [6.8, 53.0], "t": 1.6 },
+        { "match": ["United Kingdom"], "fill": "#b82929", "flag": "britain_1801", "label": "INGGRIS", "labelAt": [-3.0, 56.6], "t": 3.2 }
+      ],
+      "routes": [
+        { "from": [2.35, 48.85], "to": [4.90, 52.20], "via": [4.2, 50.3], "kind": "attack", "color": "#1d3880", "t0": 1.4, "t1": 3.0 },
+        { "from": [-1.2, 50.6], "to": [-7.5, 43.2], "via": [-5.2, 48.0], "kind": "ship", "sailFlag": "britain_1801", "count": 2, "t0": 3.4, "t1": 6.4 }
+      ],
+      "characters": [
+        { "id": "napoleon", "at": [1.8, 48.2], "face": "right", "pose": "point", "expr": "smug", "hold": "sword", "size": 0.76, "enter": 0.8 },
+        { "id": "british_gen", "at": [-2.6, 51.6], "face": "right", "pose": "hold", "expr": "angry", "hold": "flag", "holdFlag": "britain_1801", "size": 0.74, "enter": 3.4 }
+      ],
+      "props": [
+        { "icon": "fire", "at": [4.2, 50.6], "size": 0.9, "t": 0.8 }
+      ],
+      "callout": { "text": "MASALAH 1: PERANG EROPA", "x": 0.5, "y": 0.25, "t": 0.25 }
+    },
+    {
+      "start": 18.0,
+      "end": 23.0,
+      "mode": "map",
+      "ambience": "ocean",
+      "dateBadge": "1808 • MISI KE JAWA",
+      "note": "Daendels dikirim 1808 dengan 1 tugas: pertahankan Jawa",
+      "clearHighlights": true,
+      "camera": { "center": [64.0, 12.0], "zoom": 2.3, "move": 1.2, "drift": 0.04 },
+      "highlights": [
+        { "match": ["Batavian Republic"], "fill": "#d46a2c", "t": 0.2 },
+        { "match": ["Dutch East Indies"], "fill": "#e07b24", "label": "JAWA", "labelAt": [108.0, -16.5], "t": 0.6, "pulse": true }
+      ],
+      "routes": [
+        { "from": [5.0, 52.0], "to": [106.8, -6.2], "via": [40.0, -28.0], "kind": "ship", "sailFlag": "nl_batavia", "count": 2, "t0": 0.3, "t1": 3.0 }
+      ],
+      "characters": [
+        {
+          "id": "daendels",
+          "at": [84.0, 8.0],
+          "face": "right",
+          "pose": "point",
+          "expr": "angry",
+          "hold": "sword",
+          "size": 0.82,
+          "enter": 1.6,
+          "bubble": { "text": "PERTAHANKAN JAWA!", "t": 2.0, "style": "badge", "dur": 2.8 }
+        }
+      ],
+      "pins": [
+        { "at": [106.82, -6.18], "label": "BATAVIA", "icon": "capital", "labelSide": "top", "t": 1.2 }
+      ]
+    },
+    {
+      "start": 23.0,
+      "end": 32.8,
+      "mode": "scene",
+      "env": "mud_road_1808",
+      "ambience": "jungle",
+      "dateBadge": "JAWA • 1808",
+      "note": "Masalah 2: jalan rusak, pasukan tak bisa bergerak cepat, berminggu-minggu",
+      "characters": [
+        {
+          "id": "daendels",
+          "x": 0.30,
+          "y": 0.78,
+          "face": "right",
+          "pose": "shock",
+          "expr": "angry",
+          "hold": "map",
+          "size": 1.05,
+          "poseAt": [
+            { "t": 4.2, "pose": "point", "expr": "angry" }
+          ],
+          "bubble": { "text": "BERMINGGU-MINGGU?!", "t": 5.0, "style": "speech", "dur": 3.8 }
+        }
+      ],
+      "props": [
+        { "icon": "cannon", "x": 0.74, "y": 0.77, "size": 1.28, "t": 0.5 },
+        { "icon": "cross", "x": 0.74, "y": 0.56, "size": 0.92, "t": 2.4 }
+      ],
+      "callout": { "text": "MASALAH 2: JALAN RUSAK & LAMA", "x": 0.5, "y": 0.28, "t": 0.4 }
+    },
+    {
+      "start": 32.8,
+      "end": 39.2,
+      "mode": "map",
+      "ambience": "wind",
+      "dateBadge": "ANYER → PANARUKAN • 1.000 KM",
+      "note": "Solusi: Jalan Raya Pos 1.000 km Anyer-Panarukan dalam ~1 tahun",
+      "clearHighlights": true,
+      "camera": { "center": [109.9, -6.9], "zoom": 25.5, "move": 1.1, "drift": 0.03 },
+      "highlights": [
+        { "match": ["Dutch East Indies"], "fill": "#d9a04e", "t": 0.2 }
+      ],
+      "routes": [
+        { "from": [105.88, -6.07], "to": [107.92, -6.85], "via": [106.85, -6.18], "kind": "march", "color": "#c92626", "t0": 0.4, "t1": 2.2 },
+        { "from": [107.92, -6.85], "to": [110.42, -6.97], "via": [109.15, -6.82], "kind": "march", "color": "#c92626", "t0": 2.0, "t1": 3.6 },
+        { "from": [110.42, -6.97], "to": [113.93, -7.70], "via": [112.60, -7.15], "kind": "march", "color": "#c92626", "t0": 3.4, "t1": 5.2 }
+      ],
+      "pins": [
+        { "at": [105.88, -6.07], "label": "ANYER", "icon": "milestone", "labelSide": "top", "size": 0.85, "t": 0.3 },
+        { "at": [107.92, -6.85], "label": "SUMEDANG", "icon": "mountain", "labelSide": "bottom", "size": 0.82, "t": 1.8 },
+        { "at": [110.42, -6.97], "label": "SEMARANG", "icon": "city", "labelSide": "top", "size": 0.82, "t": 3.1 },
+        { "at": [113.93, -7.70], "label": "PANARUKAN", "icon": "milestone", "labelSide": "bottom", "size": 0.85, "t": 4.4 }
+      ],
+      "callout": { "text": "~1.000 KM • ±1 TAHUN!", "x": 0.5, "y": 0.25, "t": 0.8 }
+    },
+    {
+      "start": 39.2,
+      "end": 44.8,
+      "mode": "scene",
+      "env": "treaty_hall",
+      "ambience": "court",
+      "dateBadge": "KAS KOLONIAL • 1808",
+      "note": "Masalah 3: uang. Kas kosong -> Daendels pilih kerja paksa",
+      "characters": [
+        {
+          "id": "daendels",
+          "x": 0.28,
+          "y": 0.78,
+          "face": "right",
+          "pose": "shrug",
+          "expr": "worried",
+          "hold": "scroll",
+          "size": 1.05,
+          "poseAt": [
+            { "t": 2.8, "pose": "point", "expr": "smug" }
+          ],
+          "bubble": { "text": "KERJA PAKSA!", "t": 3.0, "style": "badge", "dur": 2.4 }
+        }
+      ],
+      "props": [
+        { "icon": "empty_chest", "x": 0.72, "y": 0.77, "size": 1.38, "t": 0.3 }
+      ],
+      "callout": { "text": "MASALAH 3: KAS KOSONG", "x": 0.5, "y": 0.27, "t": 0.3 }
+    },
+    {
+      "start": 44.8,
+      "end": 49.8,
+      "mode": "scene",
+      "env": "postweg_build",
+      "ambience": "jungle",
+      "dateBadge": "SISTEM RODI • 1808–1809",
+      "note": "Bupati diperintahkan kerahkan rakyat, upah minim atau tanpa upah",
+      "characters": [
+        {
+          "id": "daendels",
+          "x": 0.20,
+          "y": 0.78,
+          "face": "right",
+          "pose": "give",
+          "expr": "angry",
+          "hold": "scroll",
+          "size": 0.98
+        },
+        {
+          "id": "pangeran_kornel",
+          "x": 0.50,
+          "y": 0.78,
+          "face": "left",
+          "pose": "think",
+          "expr": "worried",
+          "size": 0.98
+        },
+        {
+          "id": "pekerja_jawa",
+          "x": 0.80,
+          "y": 0.78,
+          "face": "left",
+          "pose": "sad",
+          "expr": "sad",
+          "hold": "pickaxe",
+          "size": 0.98,
+          "bubble": { "text": "TANPA UPAH...", "t": 2.0, "style": "speech", "dur": 2.6 }
+        }
+      ],
+      "callout": { "text": "PERINTAH KERJA PAKSA", "x": 0.5, "y": 0.27, "t": 0.35 }
+    },
+    {
+      "start": 49.8,
+      "end": 57.2,
+      "mode": "scene",
+      "env": "cadas_pangeran",
+      "ambience": "wind",
+      "dateBadge": "CADAS PANGERAN • SUMEDANG",
+      "note": "Masalah 4: medan. Tebing batu keras Cadas Pangeran dibelah alat sederhana, korban berjatuhan",
+      "characters": [
+        {
+          "id": "pekerja_jawa",
+          "x": 0.30,
+          "y": 0.78,
+          "face": "right",
+          "pose": "fight",
+          "expr": "worried",
+          "hold": "pickaxe",
+          "size": 1.02,
+          "poseAt": [
+            { "t": 4.4, "pose": "sad", "expr": "sad" }
+          ]
+        }
+      ],
+      "props": [
+        { "icon": "pickaxe", "x": 0.62, "y": 0.76, "size": 1.25, "t": 0.5 },
+        { "icon": "skull", "x": 0.82, "y": 0.77, "size": 1.05, "t": 4.0 }
+      ],
+      "callout": { "text": "MASALAH 4: TEBING CADAS PANGERAN", "x": 0.5, "y": 0.27, "t": 0.35 }
+    },
+    {
+      "start": 57.2,
+      "end": 62.6,
+      "mode": "scene",
+      "env": "cadas_pangeran",
+      "ambience": "wind",
+      "dateBadge": "SUMEDANG • PANGERAN KORNEL",
+      "note": "Kisah turun-temurun: Bupati Sumedang Pangeran Kornel sambut Daendels tangan kiri genggam keris",
+      "characters": [
+        {
+          "id": "pangeran_kornel",
+          "x": 0.28,
+          "y": 0.78,
+          "face": "right",
+          "pose": "hold",
+          "expr": "angry",
+          "hold": "keris",
+          "size": 1.08,
+          "bubble": { "text": "GENGGAM KERIS!", "t": 1.6, "style": "badge", "dur": 3.2 }
+        },
+        {
+          "id": "daendels",
+          "x": 0.74,
+          "y": 0.78,
+          "face": "left",
+          "pose": "shock",
+          "expr": "shock",
+          "size": 1.06
+        }
+      ],
+      "callout": { "text": "PROTES PANGERAN KORNEL", "x": 0.5, "y": 0.27, "t": 0.3 }
+    },
+    {
+      "start": 62.6,
+      "end": 67.2,
+      "mode": "scene",
+      "env": "cadas_pangeran",
+      "ambience": "wind",
+      "dateBadge": "KORBAN JIWA • DIPERDEBATKAN",
+      "note": "Angka korban sering disebut ~12.000 jiwa, tapi diperdebatkan sejarawan",
+      "characters": [
+        {
+          "id": "pekerja_jawa",
+          "x": 0.28,
+          "y": 0.78,
+          "face": "right",
+          "pose": "sad",
+          "expr": "sad",
+          "size": 1.02
+        }
+      ],
+      "props": [
+        { "icon": "memorial", "x": 0.62, "y": 0.78, "size": 1.32, "t": 0.25 },
+        { "icon": "question", "x": 0.80, "y": 0.56, "size": 0.96, "t": 2.2 }
+      ],
+      "callout": { "text": "~12.000 JIWA? (DIPERDEBATKAN)", "x": 0.5, "y": 0.27, "t": 0.4 }
+    },
+    {
+      "start": 67.2,
+      "end": 71.2,
+      "mode": "scene",
+      "env": "postweg_build",
+      "ambience": "wind",
+      "dateBadge": "1809–1811 • IRONI TERBESAR",
+      "note": "Masalah 5: jalannya selesai, tapi Jawa tetap jatuh",
+      "characters": [
+        {
+          "id": "daendels",
+          "x": 0.28,
+          "y": 0.78,
+          "face": "right",
+          "pose": "shock",
+          "expr": "jawdrop",
+          "size": 1.06,
+          "bubble": { "text": "JAWA JATUH?!", "t": 1.6, "style": "speech", "dur": 2.2 }
+        }
+      ],
+      "props": [
+        { "icon": "milestone", "x": 0.64, "y": 0.77, "size": 1.25, "t": 0.2 },
+        { "icon": "cross", "x": 0.76, "y": 0.55, "size": 1.0, "t": 1.8 }
+      ],
+      "callout": { "text": "MASALAH 5: JALAN SELESAI, JAWA JATUH", "x": 0.5, "y": 0.27, "t": 0.3 }
+    },
+    {
+      "start": 71.2,
+      "end": 76.6,
+      "mode": "map",
+      "ambience": "battle",
+      "dateBadge": "AGUSTUS 1811 • INVASI INGGRIS",
+      "note": "1811 Daendels ditarik pulang, Inggris mendarat & merebut Jawa relatif cepat",
+      "clearHighlights": true,
+      "camera": { "center": [108.8, -5.6], "zoom": 20.5, "move": 1.0, "drift": 0.04 },
+      "highlights": [
+        { "match": ["Dutch East Indies"], "fill": "#b82929", "flag": "britain_1801", "label": "INGGRIS 1811", "labelAt": [110.6, -8.3], "t": 1.6 }
+      ],
+      "routes": [
+        { "from": [106.2, -1.6], "to": [106.95, -6.10], "via": [106.4, -3.8], "kind": "ship", "sailFlag": "britain_1801", "count": 3, "t0": 0.5, "t1": 2.8 },
+        { "from": [106.95, -6.10], "to": [110.5, -7.0], "via": [108.8, -6.5], "kind": "attack", "color": "#b82929", "t0": 2.2, "t1": 4.2 }
+      ],
+      "characters": [
+        { "id": "british_gen", "at": [107.6, -6.6], "face": "right", "pose": "cheer", "expr": "smug", "hold": "flag", "holdFlag": "britain_1801", "size": 0.85, "enter": 2.0 }
+      ],
+      "props": [
+        { "icon": "battle", "at": [106.9, -6.2], "size": 0.95, "t": 1.8 }
+      ],
+      "callout": { "text": "INGGRIS REBUT JAWA • 1811", "x": 0.5, "y": 0.25, "t": 0.35 }
+    },
+    {
+      "start": 76.6,
+      "end": 80.2,
+      "mode": "scene",
+      "env": "java_landing_1811",
+      "ambience": "battle",
+      "dateBadge": "JAWA • 1811",
+      "note": "Jalan dengan keringat & nyawa gagal menyelamatkan koloninya",
+      "characters": [
+        {
+          "id": "british_gen",
+          "x": 0.28,
+          "y": 0.78,
+          "face": "right",
+          "pose": "cheer",
+          "expr": "smug",
+          "hold": "flag",
+          "holdFlag": "britain_1801",
+          "size": 1.05
+        },
+        {
+          "id": "pekerja_jawa",
+          "x": 0.76,
+          "y": 0.78,
+          "face": "left",
+          "pose": "sad",
+          "expr": "sad",
+          "size": 1.0
+        }
+      ],
+      "props": [
+        { "icon": "cannon", "x": 0.53, "y": 0.77, "size": 1.05, "t": 0.2 }
+      ],
+      "callout": { "text": "GAGAL MENYELAMATKAN KOLONI", "x": 0.5, "y": 0.27, "t": 0.3 }
+    },
+    {
+      "start": 80.2,
+      "end": 82.0,
+      "mode": "map",
+      "ambience": "wind",
+      "dateBadge": "WARISAN 2 ABAD • PANTURA",
+      "note": "Tapi jalan itu tidak hilang",
+      "clearHighlights": true,
+      "camera": { "center": [109.9, -6.9], "zoom": 25.5, "move": 0.8, "drift": 0.04 },
+      "highlights": [
+        { "match": ["Dutch East Indies"], "fill": "#2d7a4a", "label": "PULAU JAWA", "labelAt": [109.9, -8.3], "t": 0.1 }
+      ],
+      "routes": [
+        { "from": [105.88, -6.07], "to": [113.93, -7.70], "via": [109.9, -6.6], "kind": "trade", "color": "#f2c230", "t0": 0.1, "t1": 1.4 }
+      ],
+      "callout": { "text": "JALAN ITU TIDAK HILANG", "x": 0.5, "y": 0.25, "t": 0.2 }
+    },
+    {
+      "start": 82.0,
+      "end": 85.8,
+      "mode": "scene",
+      "env": "pantura_mudik",
+      "ambience": "city",
+      "dateBadge": "PANTURA • URAT NADI JAWA",
+      "note": "2 abad kemudian jadi Jalur Pantura, urat nadi ekonomi & mudik jutaan keluarga",
+      "characters": [
+        {
+          "id": "pemudik",
+          "x": 0.26,
+          "y": 0.78,
+          "face": "right",
+          "pose": "cheer",
+          "expr": "grin",
+          "size": 1.04,
+          "bubble": { "text": "JALUR PANTURA!", "t": 0.35, "style": "badge", "dur": 2.8 }
+        }
+      ],
+      "props": [
+        { "icon": "mudik_car", "x": 0.68, "y": 0.78, "size": 1.38, "t": 0.2 }
+      ],
+      "callout": { "text": "URAT NADI EKONOMI & MUDIK", "x": 0.5, "y": 0.27, "t": 0.5 }
+    },
+    {
+      "start": 85.8,
+      "end": 88.6,
+      "mode": "scene",
+      "env": "cadas_pangeran",
+      "ambience": "wind",
+      "dateBadge": "SEJARAH YANG TERLUPAKAN",
+      "note": "Kita menikmati hasilnya, kisah para pembangun jarang diceritakan",
+      "characters": [
+        {
+          "id": "pekerja_jawa",
+          "x": 0.24,
+          "y": 0.78,
+          "face": "right",
+          "pose": "sad",
+          "expr": "sad",
+          "hold": "pickaxe",
+          "size": 1.02
+        },
+        {
+          "id": "pemudik",
+          "x": 0.78,
+          "y": 0.78,
+          "face": "left",
+          "pose": "think",
+          "expr": "worried",
+          "size": 1.02
+        }
+      ],
+      "props": [
+        { "icon": "memorial", "x": 0.51, "y": 0.77, "size": 1.15, "t": 0.2 }
+      ],
+      "callout": { "text": "JASA YANG JARANG DICERITAKAN", "x": 0.5, "y": 0.27, "t": 0.3 }
+    },
+    {
+      "start": 88.6,
+      "end": 91.16,
+      "mode": "scene",
+      "env": "pantura_mudik",
+      "ambience": "city",
+      "dateBadge": "DISKUSI SEJARAH",
+      "note": "CTA: Pantaskah Daendels disebut pahlawan pembangunan? Tulis di komentar",
+      "characters": [
+        {
+          "id": "daendels",
+          "x": 0.24,
+          "y": 0.78,
+          "face": "right",
+          "pose": "hold",
+          "expr": "smug",
+          "hold": "map",
+          "size": 1.04
+        },
+        {
+          "id": "pekerja_jawa",
+          "x": 0.76,
+          "y": 0.78,
+          "face": "left",
+          "pose": "hold",
+          "expr": "angry",
+          "hold": "pickaxe",
+          "size": 1.04
+        }
+      ],
+      "props": [
+        { "icon": "question", "x": 0.50, "y": 0.62, "size": 1.18, "t": 0.2 }
+      ],
+      "callout": { "text": "PAHLAWAN PEMBANGUNAN?", "x": 0.5, "y": 0.27, "t": 0.25 }
+    }
+  ],
+  "sfx": [
+    { "t": 0.2, "file": "whoosh.wav", "gain": 0.45 },
+    { "t": 3.2, "file": "war_drum.wav", "gain": 0.60 },
+    { "t": 5.7, "file": "sword_draw.wav", "gain": 0.55 },
+    { "t": 10.0, "file": "boom.wav", "gain": 0.60 },
+    { "t": 11.4, "file": "chalk.wav", "gain": 0.48 },
+    { "t": 13.5, "file": "waves.wav", "gain": 0.42 },
+    { "t": 18.2, "file": "horn.wav", "gain": 0.55 },
+    { "t": 20.2, "file": "pop.wav", "gain": 0.50 },
+    { "t": 23.2, "file": "whoosh.wav", "gain": 0.45 },
+    { "t": 25.4, "file": "jawdrop.wav", "gain": 0.50 },
+    { "t": 33.0, "file": "chalk.wav", "gain": 0.52 },
+    { "t": 35.0, "file": "march.wav", "gain": 0.52 },
+    { "t": 39.4, "file": "paper.wav", "gain": 0.48 },
+    { "t": 42.2, "file": "war_drum.wav", "gain": 0.60 },
+    { "t": 45.0, "file": "paper.wav", "gain": 0.48 },
+    { "t": 50.0, "file": "clash.wav", "gain": 0.55 },
+    { "t": 54.0, "file": "bell.wav", "gain": 0.52 },
+    { "t": 57.4, "file": "sword_draw.wav", "gain": 0.62 },
+    { "t": 62.8, "file": "gong.wav", "gain": 0.58 },
+    { "t": 67.4, "file": "jawdrop.wav", "gain": 0.55 },
+    { "t": 71.4, "file": "boom.wav", "gain": 0.62 },
+    { "t": 73.2, "file": "clash.wav", "gain": 0.55 },
+    { "t": 76.8, "file": "horn.wav", "gain": 0.52 },
+    { "t": 80.3, "file": "chime.wav", "gain": 0.52 },
+    { "t": 82.2, "file": "whoosh.wav", "gain": 0.48 },
+    { "t": 86.0, "file": "gong.wav", "gain": 0.55 },
+    { "t": 88.8, "file": "ding.wav", "gain": 0.55 }
+  ]
+}
